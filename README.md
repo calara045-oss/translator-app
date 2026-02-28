@@ -1,11 +1,16 @@
 # translated.io
 
-A sleek, responsive translator web app built with React and Vite. Features a dark glassmorphism UI with a cosmic space aesthetic, real-time translation via the MyMemory API, and support for 60+ languages via a searchable dropdown.
+A sleek, responsive translator web app built with React a
+nd Vite. Features a dark glassmorphism UI with a cosmic space aesthetic, real-time translation via the MyMemory API, and support for 60+ languages via a searchable dropdown.
 
 ![translated.io preview](src/assets/hero_img-sm.jpg)
 
 ---
+## Live Demo
 
+[**Translator App**](https://easy-translator-app.vercel.app) — try it now on Vercel
+
+---
 ## ✨ Features
 
 - **Real-time translation** — debounced API calls (400ms) trigger automatically as you type
