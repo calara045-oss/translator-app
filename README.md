@@ -44,7 +44,7 @@ nd Vite. Features a dark glassmorphism UI with a cosmic space aesthetic, real-ti
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/translated-io.git
+git clone https://github.com/calara045-oss/translator-app.git
 cd translated-io
 
 # 2. Install dependencies
